@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOBLIE PHONE FILTER</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background-color: #3e2723;
+      color: #d7ccc8;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    
+    h1 {
+      text-align: center;
+      color: #d7ccc8;
+      margin-bottom: 30px;
+    }
+    
+    .filter-container {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+    
+    select {
+      width: 200px;
+      padding: 10px;
+      background-color: #5d4037;
+      color: #d7ccc8;
+      border: 2px solid #6d4c41;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    
+    select:focus {
+      outline: none;
+      border-color: #8d6e63;
+    }
+    
+    button {
+      padding: 10px 30px;
+      background-color: #6d4c41;
+      color: #d7ccc8;
+      border: 2px solid #8d6e63;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    
+    button:hover {
+      background-color: #8d6e63;
+    }
+    
+    .cards-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    
+    .card {
+      background-color: #4e342e;
+      border: 2px solid #6d4c41;
+      border-radius: 8px;
+      width: 300px;
+      padding: 20px;
+    }
+    
+    .card-header {
+      background-color: #815a4d;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 15px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+      color: #d7ccc8;
+    }
+    
+    .card-body {
+      margin-bottom: 15px;
+    }
+    
+    .card-title {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #bcaaa4;
+    }
+    
+    .card-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #a1887f;
+    }
+    
+    .card-footer {
+      background-color: #411609;
+      padding: 10px;
+      border-radius: 4px;
+      text-align: center;
+      font-size: 14px;
+      color: #d7ccc8;
+    }
+    
+    .spec-item {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+    
+  
+  </style>
+</head>
+
+<body>
+  <h1>MOBLIE PHONE FILTER</h1>
+  
+  <div class="filter-container">
+    <select id="brand" onchange="selectBrand()">
+      <option value="">Select Brand</option>
+    </select>
+    <select id="model">
+      <option value="">Select Model</option>
+    </select>
+    <button onclick="selectModel()">Get Data</button>
+  </div>
+
+  <div class="cards-container" id="card"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
